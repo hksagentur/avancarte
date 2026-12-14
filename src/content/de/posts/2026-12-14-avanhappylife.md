@@ -1,7 +1,7 @@
 ---
 title: AvanHappyLife
 draft: false
-cover: /assets/media/happylife.png
+cover: /assets/media/happylife.jpg
 attachments:
   - url: /assets/media/happylife.pdf
     title: AvanHappyLife
