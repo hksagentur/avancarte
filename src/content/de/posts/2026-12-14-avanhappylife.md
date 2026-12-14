@@ -4,7 +4,7 @@ draft: false
 cover: /assets/media/happylife.png
 attachments:
   - url: /assets/media/happylife.pdf
-    title: Flyer HappyLife
+    title: AvanHappyLife
 ---
 HAPPY LIFE - Bunte Grüße, die Freude schenken!
 Diese ausdrucksstarke Grußkartenserie begeistert mit leuchtenden Farben, modernen Designs und einer
